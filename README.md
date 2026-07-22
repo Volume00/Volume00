@@ -15,10 +15,11 @@ $ whoami
 
 PATRICK CHEN — Sublimearts.io
 ────────────────────────────────────────────────
+[ OK ]   builds & sells native Windows desktop apps (Python, Nuitka --standalone)
 [ OK ]   designs & ships multilingual web projects (Next.js, 9 languages, day one)
-[ OK ]   builds native Windows software & automated trading systems (Python)
-[LIVE]   currently building: Sublimearts.io — web design studio
-[ -- ]   solo. no funding. building things I'd actually use myself.
+[ OK ]   runs a licensing-as-a-service SDK (SublimeKeys — PyPI + npm)
+[LIVE]   currently shipping: BackDrop_ v1.1.2 — ghost video overlay for Windows
+[ -- ]   solo. no funding. no subscriptions on my own products. pay once, own it.
 ```
 
 <br>
@@ -26,8 +27,11 @@ PATRICK CHEN — Sublimearts.io
 ```
 $ ls -la ~/projects
 
-sublimearts-io       web design studio · Next.js, 9 languages, i18n from day one      live
-zeroedge-spot        spot trading bot · Python, MEXC API                              private
+backdrop_            ghost video overlay for Windows · Python + PyQt6 + VLC        live · €14.90
+reelnox-studio       GPU-accelerated video compressor · Nuitka --standalone        live · €19.90
+timepeek             floating multi-timezone clock widget for Windows             live
+sublimekeys          licensing-as-a-service SDK · Python + Node.js, Ed25519        live · pypi + npm
+sublimearts-io       web design studio · Next.js, 9 languages, i18n from day one   live
 ```
 
 <br>
