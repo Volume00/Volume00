@@ -3,37 +3,32 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f43f5e,100:f97316&height=210&section=header&text=PATRICK%20CHEN&fontSize=52&fontColor=0d0d14&fontAlignY=35&desc=Sublimearts.io%20%C2%B7%20Indie%20Developer%20%C2%B7%20Windows%20Native%20Software&descAlignY=56&descSize=18&descColor=0d0d14&animation=fadeIn" width="100%" />
 
 <a href="https://sublimearts.io">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1200&color=F97316&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=90&lines=Shipping+native+Windows+software+in+Python;BackDrop_+%C2%B7+ReelNox+Studio+%C2%B7+TimePeek+%C2%B7+SublimeKeys;No+team.+No+investors.+Just+code+that+ships." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1200&color=F97316&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=90&lines=Shipping+native+Windows+software+in+Python%3BBuilding+Sublimearts.io+%C2%B7+multilingual+web+%2B+automation%3BNo+team.+No+investors.+Just+code+that+ships." />
 </a>
 
 </div>
 
 <br>
 
+```
 $ whoami
 
 PATRICK CHEN — Sublimearts.io
 ────────────────────────────────────────────────
-[ OK ]   builds & sells native Windows desktop apps (Python, Nuitka --standalone)
 [ OK ]   designs & ships multilingual web projects (Next.js, 9 languages, day one)
-[ OK ]   runs a licensing-as-a-service SDK (SublimeKeys — PyPI + npm)
-[LIVE]   currently shipping: BackDrop_ v1.1.2 — ghost video overlay for Windows
-[ -- ]   solo. no funding. no subscriptions on my own products. pay once, own it.
-
-
+[ OK ]   builds native Windows software & automated trading systems (Python)
+[LIVE]   currently building: Sublimearts.io — web design studio
+[ -- ]   solo. no funding. building things I'd actually use myself.
+```
 
 <br>
 
+```
 $ ls -la ~/projects
 
-backdrop_            ghost video overlay for Windows · Python + PyQt6 + VLC        live · €14.90
-reelnox-studio       GPU-accelerated video compressor · Nuitka --standalone        live · €19.90
-timepeek             floating multi-timezone clock widget for Windows             live
-sublimekeys          licensing-as-a-service SDK · Python + Node.js, Ed25519        live · pypi + npm
-sublimearts-io       this website · Next.js, 9 languages, i18n from day one       live
-zeroedge-spot        spot trading bot · Python, MEXC API                         private
-
-
+sublimearts-io       web design studio · Next.js, 9 languages, i18n from day one      live
+zeroedge-spot        spot trading bot · Python, MEXC API                              private
+```
 
 <br>
 
@@ -56,13 +51,13 @@ zeroedge-spot        spot trading bot · Python, MEXC API                       
 
 <br>
 
+```
 $ reach --list
 
 → site      sublimearts.io
 → x         @sublimeartsio
 → contact   hello@sublimearts.io
-
-
+```
 
 <div align="center">
 
